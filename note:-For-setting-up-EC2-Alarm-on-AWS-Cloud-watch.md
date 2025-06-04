@@ -20,3 +20,5 @@ Terminate - The instance is permanently deleted. You can't connect to or start t
 
 ![image](https://github.com/user-attachments/assets/3c4ce5ae-eaa8-4d23-aa4f-fcd263197fb2)
 
+then save
+![image](https://github.com/user-attachments/assets/fb820d28-b22a-4202-849a-8b41c800b22a)
